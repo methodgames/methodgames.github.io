@@ -89,7 +89,7 @@ Thank you for being respectful, creative, and simply amazing.
 **This wipe, there will be a designated PVP and raid zone (which will be referred to as PRZ below), as designated by the yellow outline below.** If your TC authorization range extends into the PRZ, your base will be considered within the PRZ and are subject to <a href="#PVP-Raid-Zone">PRZ rules</a>. There should be no question of whether your base is on the border of the PRZ.
 
 <p align="center">
-  <img src="/assets/2026-11_PRZ.png"/>
+  <img src="/assets/2026-12_PRZ.png"/>
 </p>
 
 <a name="Building-and-Gameplay"></a>
@@ -238,14 +238,14 @@ Thank you for being respectful, creative, and simply amazing.
 | Military Tunnels<sup> (PRZ)</sup>                 | <a href="#LockedCrates">Locked Crates<sup>†</sup></a>         | Satellite Dish                                               | Barn / Ranch                                     |
 | Power Plant                                       |                                                               | Ferry Terminal                                               | <a href="#Method-Town-Center">Method Town Center |
 | Airfield                                          |                                                               | Abandoned Military Base                                      |                                                  |
-| Underwater Labs                                   |                                                               | HQM Quarry                                                   |                                                  |
-| Sulfur Quarry<sup> (PRZ)</sup>                    |                                                               | Stone Quarry                                                 |                                                  |
-|                                                   |                                                               | Jungle Ziggurat                                              |                                                  |
+| Dome<sup> (PRZ)</sup>                             |                                                               | HQM Quarry                                                   |                                                  |
+| Stone Quarry<sup> (PRZ)</sup>                     |                                                               | Sulfur Quarry                                                |                                                  |
+| R6 Mining Outpost<sup> (PRZ)</sup>                |                                                               | Jungle Ziggurat                                              |                                                  |
 |                                                   |                                                               | Sewer Branch                                                 |                                                  |
 |                                                   |                                                               | Train Yard                                                   |                                                  |
 |                                                   |                                                               | Arctic Research Base                                         |                                                  |
+|                                                   |                                                               | Underwater Labs                                              |                                                  |
 |                                                   |                                                               | Harbors<a href="#CargoShip"><sup> (!CS)</sup></a>            |                                                  |
-|                                                   |                                                               | Dome<a href="#LockedCrates"><sup> (!LC)</sup></a>            |                                                  |
 |                                                   |                                                               | Water Treatment<a href="#LockedCrates"><sup> (!LC)</sup></a> |                                                  |
 |                                                   |                                                               | Junkyard<a href="#LockedCrates"><sup> (!LC)</sup></a>        |                                                  |
 | Deep Sea                                          |                                                               | <a href="#WorkCarts">Work Carts<sup>†</sup></a>              |                                                  |
@@ -479,7 +479,7 @@ The Method Town Center (**MTC**) will be a hub for fostering interactive gamepla
 <p style="margin-bottom: 15px;">&nbsp;</p>
 
 <p align="center">
-<img src="/assets/2026-11_MTC.png"/>
+<img src="/assets/2026-12_MTC.png"/>
 </p>
 
 <a name="PVP-Raid-Zone" style="display: block; margin-top: 16px;"></a>
